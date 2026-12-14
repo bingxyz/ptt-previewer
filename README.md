@@ -4,7 +4,7 @@
 
 ## 使用方式
 
-1. 下載專案，用瀏覽器開啟 `index.html`。
+1. 點開 [PTT 文章預覽器](https://bingxyz.github.io/ptt-previewer/)，直接在瀏覽器使用。
 2. 貼上文章或匯入 TXT，編輯並確認預覽效果。
 3. 複製全文或匯出 TXT，再自行貼到 PTT 發文。
 
